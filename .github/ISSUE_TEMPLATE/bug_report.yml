@@ -1,0 +1,76 @@
+name: Bug report
+description: Report something that went wrong in HeroQuest Revived V2.
+title: "[Bug]: "
+labels: ["bug"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for taking the time to report a bug.
+        This repository is public: before you post, remove any private information (names, email addresses, file paths with your user name) from screenshots and logs.
+  - type: input
+    id: build
+    attributes:
+      label: Game build
+      description: The version or build number shown in the game's settings or title screen.
+      placeholder: e.g. 2.0.0 (build 1234)
+    validations:
+      required: true
+  - type: dropdown
+    id: platform
+    attributes:
+      label: Platform
+      options:
+        - Windows
+        - macOS
+        - Linux
+        - Other
+    validations:
+      required: true
+  - type: input
+    id: mode
+    attributes:
+      label: Game mode
+      description: For example the quest or campaign you were playing, single player or multiplayer.
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: Steps to reproduce
+      description: What did you do, step by step, before the bug happened?
+      placeholder: |
+        1. Start quest ...
+        2. Move the Barbarian to ...
+        3. ...
+    validations:
+      required: true
+  - type: textarea
+    id: expected
+    attributes:
+      label: Expected result
+      description: What did you expect to happen?
+    validations:
+      required: true
+  - type: textarea
+    id: actual
+    attributes:
+      label: Actual result
+      description: What happened instead?
+    validations:
+      required: true
+  - type: textarea
+    id: screenshots
+    attributes:
+      label: Screenshots
+      description: Optional. Drag images here. Remove private information first.
+    validations:
+      required: false
+  - type: textarea
+    id: logs
+    attributes:
+      label: Logs
+      description: Optional. Paste relevant log lines. Remove private information first.
+      render: text
+    validations:
+      required: false
